@@ -311,7 +311,7 @@ For a printed demonstrator, place Crank over Ground’s pivot and fit Pivot Reta
 
 ## Project file
 
-<scotch-yoke-mechanism.stl> contains the eight separated printable parts. Split the imported file into independent objects in your slicer to arrange them across suitable build plates. STL does not retain the editable feature history, part names, joints, or motion asset; keep the assembled RD for editing.
+[Download the eight-part STL](scotch-yoke-mechanism.stl) contains the eight separated printable parts. Split the imported file into independent objects in your slicer to arrange them across suitable build plates. STL does not retain the editable feature history, part names, joints, or motion asset; keep the assembled RD for editing.
 
 ## Practical tips
 
